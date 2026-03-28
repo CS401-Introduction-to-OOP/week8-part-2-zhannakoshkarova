@@ -6,12 +6,12 @@ public class NetworkResource: Resource, IDisposable
 
     public override void Open()
     {
-        throw new NotImplementedException();
+        IsOpen = true;
     }
 
     public override void Close()
     {
-        throw new NotImplementedException();
+        IsOpen = false;
     }
 
     public void Dispose()
