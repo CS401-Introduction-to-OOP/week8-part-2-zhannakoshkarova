@@ -1,6 +1,6 @@
 namespace week_8_pt2;
 
-public class Pointref
+public class PointRef
 {
     public int X { get; set; }
     
